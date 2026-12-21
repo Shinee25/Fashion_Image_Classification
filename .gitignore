@@ -1,10 +1,6 @@
 # Dataset
 dataset/
 
-# Model weights
-models/*.pth
-models/*.pt
-
 # Outputs
 outputs/*
 !outputs/*.png
